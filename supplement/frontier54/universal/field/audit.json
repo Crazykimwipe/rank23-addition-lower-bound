@@ -1,0 +1,15 @@
+{
+  "allowed_disconnected_partitions_per_face": 45,
+  "all_pairs": 2025,
+  "universal_pair_bounds": {
+    "22": 27,
+    "23": 54,
+    "24": 1080,
+    "25": 864
+  },
+  "remaining_8_plus_1_pairs": {
+    "23": 54,
+    "22": 27
+  },
+  "symbolic_flag_checks": 6
+}

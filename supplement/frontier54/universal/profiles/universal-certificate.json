@@ -1,0 +1,70 @@
+{
+  "field": 2,
+  "length": 23,
+  "universal_maximum_proved_at_most": 6,
+  "distinct_factors_proved_at_least": 17,
+  "catalog_witness_proves_maximum_at_least": 4,
+  "orbit_counts_from_one_point_extensions": {
+    "2": 10,
+    "3": 35,
+    "4": 97,
+    "5": 156,
+    "6": 200,
+    "7": 238,
+    "8": 210,
+    "9": 88,
+    "10": 0
+  },
+  "completed_nonrealizability": {
+    "9": {
+      "full_profiles": 63,
+      "profiles_sha256": "bb4c715b9010f30096f346def73ab9f3f5c499833bcfbd73305c63956813b3f7",
+      "sum_matrix_ranks": {
+        "23": 63
+      },
+      "split_flattening_cases": {
+        "rank_sum_below_27": 63
+      },
+      "final_rejection_reason_counts": {
+        "1": 63
+      }
+    },
+    "8": {
+      "full_profiles": 2892,
+      "profiles_sha256": "aea580b997956e354dc7d4f4689d4ccb19e93aed9aa775b2e6a4dadbfb38e599",
+      "sum_matrix_ranks": {
+        "23": 813,
+        "24": 1511,
+        "25": 522,
+        "26": 46
+      },
+      "split_flattening_cases": {
+        "rank_sum_below_27": 2892
+      },
+      "final_rejection_reason_counts": {
+        "1": 2892
+      }
+    },
+    "7": {
+      "full_profiles": 2482,
+      "profiles_sha256": "47e2b573ed9a53c5d30608b9b6c6505d3859af3f020faec8fef6a6db701b2ac3",
+      "sum_matrix_ranks": {
+        "27": 2176,
+        "28": 300,
+        "29": 6
+      },
+      "split_flattening_cases": {
+        "passes_basic_rank_sum": 2482
+      },
+      "final_rejection_reason_counts": {
+        "2": 311,
+        "3": 20,
+        "4": 16,
+        "5": 2135
+      }
+    }
+  },
+  "independent_seven_profile_files_identical": true,
+  "positive_profiles_passing": 195,
+  "unrestricted_bound_5_verified": false
+}

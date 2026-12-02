@@ -1,0 +1,20 @@
+{
+  "source_sha256": "349056a0ea869130d63d33cb4604f8e25d599c3623f0cf166a3926d3ae0b54f8",
+  "compressed_source_sha256": "d1318331553642d3822a746d23be85017254b44573621a87db4c1c61c90b2d27",
+  "count_by_dimension": [
+    0,
+    511,
+    10976,
+    21035,
+    157535,
+    56987,
+    10157,
+    16807,
+    343,
+    0
+  ],
+  "record_encoding": "<QBB (low,high,lb)",
+  "output_sha256": "a2ad35b0d7740e45e83e0074bb19f0df223843dd10c04b95305433f5d01113df",
+  "records": 274351,
+  "output_bytes": 2743510
+}

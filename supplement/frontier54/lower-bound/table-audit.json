@@ -1,0 +1,33 @@
+{
+  "binary_sha256": "349056a0ea869130d63d33cb4604f8e25d599c3623f0cf166a3926d3ae0b54f8",
+  "record_count": 8283457,
+  "all_subspace_count": 8283458,
+  "all_subspaces_by_dimension": [
+    1,
+    511,
+    43435,
+    788035,
+    3309747,
+    3309747,
+    788035,
+    43435,
+    511,
+    1
+  ],
+  "records_by_dimension": [
+    1,
+    511,
+    43435,
+    788035,
+    3309747,
+    3309747,
+    788035,
+    43435,
+    511,
+    0
+  ],
+  "all_keys_canonical_rref": true,
+  "repeated_keys": 0,
+  "only_missing_subspace": "whole 9-dimensional space",
+  "raw_bound_for_zero_subspace": 20
+}

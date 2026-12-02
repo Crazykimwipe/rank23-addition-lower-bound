@@ -1,0 +1,49 @@
+{
+  "control": "published cn122 after rational wire scalings",
+  "faces": [
+    {
+      "gates": 13,
+      "components": 1,
+      "chords": 5
+    },
+    {
+      "gates": 14,
+      "components": 1,
+      "chords": 6
+    },
+    {
+      "gates": 14,
+      "components": 1,
+      "chords": 6
+    }
+  ],
+  "nonzero_diagonal": 27,
+  "off_diagonal_zero": 702,
+  "quartics": 8,
+  "independently_reconstructed_diagonal": 27,
+  "corrupted_diagonal_rejected": true,
+  "all_axes_control": {
+    "name": "3x3x3_m23_82f2f91a2500a3a40fbb7a1aee254809fb84c047_ZT",
+    "integer_tensor_coefficients_checked": 729,
+    "faces": [
+      {
+        "distinct": 23,
+        "axes": 9,
+        "free_scalar_zero_helper_failed": true,
+        "signed_one_helper_failed": true
+      },
+      {
+        "distinct": 23,
+        "axes": 9,
+        "free_scalar_zero_helper_failed": true,
+        "signed_one_helper_failed": true
+      },
+      {
+        "distinct": 23,
+        "axes": 9,
+        "free_scalar_zero_helper_failed": true,
+        "signed_one_helper_failed": true
+      }
+    ]
+  }
+}

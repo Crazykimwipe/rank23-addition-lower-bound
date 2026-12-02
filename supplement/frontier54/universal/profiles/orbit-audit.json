@@ -1,0 +1,65 @@
+[
+  {
+    "doubled_points": 2,
+    "previous_orbits": 3,
+    "distinct_labeled_extensions": 673,
+    "next_orbits": 10,
+    "all_extensions_matched_by_exact_tuples": true
+  },
+  {
+    "doubled_points": 3,
+    "previous_orbits": 10,
+    "distinct_labeled_extensions": 854,
+    "next_orbits": 35,
+    "all_extensions_matched_by_exact_tuples": true
+  },
+  {
+    "doubled_points": 4,
+    "previous_orbits": 35,
+    "distinct_labeled_extensions": 1229,
+    "next_orbits": 97,
+    "all_extensions_matched_by_exact_tuples": true
+  },
+  {
+    "doubled_points": 5,
+    "previous_orbits": 97,
+    "distinct_labeled_extensions": 1374,
+    "next_orbits": 156,
+    "all_extensions_matched_by_exact_tuples": true
+  },
+  {
+    "doubled_points": 6,
+    "previous_orbits": 156,
+    "distinct_labeled_extensions": 1527,
+    "next_orbits": 200,
+    "all_extensions_matched_by_exact_tuples": true
+  },
+  {
+    "doubled_points": 7,
+    "previous_orbits": 200,
+    "distinct_labeled_extensions": 1748,
+    "next_orbits": 238,
+    "all_extensions_matched_by_exact_tuples": true
+  },
+  {
+    "doubled_points": 8,
+    "previous_orbits": 238,
+    "distinct_labeled_extensions": 1306,
+    "next_orbits": 210,
+    "all_extensions_matched_by_exact_tuples": true
+  },
+  {
+    "doubled_points": 9,
+    "previous_orbits": 210,
+    "distinct_labeled_extensions": 500,
+    "next_orbits": 88,
+    "all_extensions_matched_by_exact_tuples": true
+  },
+  {
+    "doubled_points": 10,
+    "previous_orbits": 88,
+    "distinct_labeled_extensions": 0,
+    "next_orbits": 0,
+    "all_extensions_matched_by_exact_tuples": true
+  }
+]

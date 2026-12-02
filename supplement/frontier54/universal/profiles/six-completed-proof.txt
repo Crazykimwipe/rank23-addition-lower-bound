@@ -1,0 +1,9 @@
+unprojected_reason 0 count 71091
+unprojected_reason 2 count 708
+all_projected_reason 2 count 15167
+all_projected_reason 3 count 1090
+all_projected_reason 4 count 891
+all_projected_reason 5 count 53811
+all_projected_reason 7 count 390
+all_projected_reason 8 count 450
+near_tight_search_nodes 390

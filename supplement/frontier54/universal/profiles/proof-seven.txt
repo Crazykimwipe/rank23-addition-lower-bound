@@ -1,0 +1,6 @@
+unprojected_reason 0 count 2394
+unprojected_reason 2 count 88
+all_projected_reason 2 count 311
+all_projected_reason 3 count 20
+all_projected_reason 4 count 16
+all_projected_reason 5 count 2135

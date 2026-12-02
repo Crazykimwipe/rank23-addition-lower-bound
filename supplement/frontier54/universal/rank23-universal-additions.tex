@@ -1,0 +1,129 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=23mm,bottom=24mm,left=27mm,right=27mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\rk}{\operatorname{rank}}
+\newtheorem{theorem}{Theorem}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\title{\vspace{-12mm}A lower bound of 44 additions for\\rank-23 binary matrix multiplication}
+\author{Naoki Yoshida}
+\date{Version 1.0 \enspace$\cdot$\enspace 3 December 2026}
+\begin{document}
+\maketitle
+\vspace{-6mm}
+\begin{abstract}\noindent
+We prove a computer-assisted lower bound of 44 additions for multiplying two $3\times3$ matrices using 23 bilinear products over $\F$ in standard coordinates. It applies to every decomposition, including decompositions absent from existing catalogues, and transfers to integer circuits by reduction modulo two. We show that at most six vectors can occur twice among the 23 factors on a face. This leaves two possible multiplicity patterns for a circuit with at most nine additions. Enumerating the coordinate grids and the available intermediate sums excludes both. The known 55-addition algorithm gives an upper bound. The existence of a 54-addition algorithm remains open.
+\end{abstract}
+
+\section*{1. Model and statement}
+Write $T$ for the tensor of $\operatorname{tr}(ABC)$ on three copies of $3\times3$ matrix space. A length-23 decomposition is
+\[
+                    T=\sum_{t=1}^{23} u_t\otimes v_t\otimes w_t .
+\]
+Its first two linear circuits evaluate the $u_t$ and $v_t$ at the input matrices. The output circuit maps the 23 products to the nine output entries. The external coordinates are the matrix units. Each binary addition or subtraction costs one. A copy or a new use of an existing wire is free. Recursion, communication cost and running time are outside the cost model.
+
+\begin{theorem}
+Every length-23 decomposition over $\F$ has cost at least 44. The same bound holds for a three-stage circuit over the integers with integer linear coefficients and 23 bilinear products.
+\end{theorem}
+
+Let $a,b,c$ be the costs of the three factor lists when all are oriented as circuits from nine inputs. The optimal ordinary cost is $14+a+b+c$ by linear-circuit transposition~[1]. Indeed, reverse a pruned circuit with $g$ gates, $n$ inputs and $m$ outputs. Summing the uses of each active input or intermediate takes $(2g+m)-(n+g)$ additions. Reversing twice gives equality of the optimal costs. Here $(n,m)=(9,23)$, the factors are nonzero, and each input is active by conciseness. We prove $a,b,c\ge 10$. Binary matrix multiplication has tensor rank 23~[2], so reduction of an integer circuit cannot lose one of its products.
+
+\newpage
+\section*{2. Restricting the repeated directions}
+Let $m(x)$ count how many times $x$ occurs in a fixed face. For every subspace $H$ of the nine-dimensional factor space let $q(H)$ be a certified lower bound for the rank of the quotient tensor. Projecting the decomposition gives
+\begin{equation}
+                  \sum_{x\in H}m(x)\ \le\ 23-q(H).                 \tag{1}
+\end{equation}
+We use the public quotient table accompanying Tomar~[2]. It covers all 8,283,457 proper subspaces. Use $q(0)=23$ and $q(\F^9)=0$. The minimum for a point is 21, so $m(x)\le 2$.
+
+Let $D$ denote the set of doubled vectors, $E$ the singletons, and $k=|D|$. To list possible $D$, extend a fixed pair by one vector at a time using (1) for every span of the prescribed points. Quotient by invertible left and right matrix multiplication and by transpose. Two independent enumerations, one anchored at pairs and one extending full orbits level by level, yield the following counts.
+\[
+\begin{array}{c|rrrrrrrrr}
+ k&2&3&4&5&6&7&8&9&10\\ \hline
+ \text{orbits}&10&35&97&156&200&238&210&88&0
+\end{array}
+\]
+If ten doubled vectors were possible they would contain a listed ten-element set. For $k=7,8,9$ enumerate $23-2k$ singletons using (1). A further contraction by a matrix $X$ has rank $3\rk X$ and needs at least that many active terms. The split flattening of Yang et al.\ gives $\sum m(x)\rk x\ge27$~[5]. At equality an invertible factor forces length 25~[2]. For a repeated rank-$s$ matrix the diagonal and off-diagonal saturation identities give an identity matrix of size $m(x)s$ factoring through a space of dimension three. Thus $m(x)s\le3$ at equality.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$k$& Doubled-set orbits & Full profiles sent to final tests & Retained\\
+\midrule
+7&238&2,482&0\\
+8&210&2,892&0\\
+9&88&63&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At seven the enumeration already uses an upper bound on the attainable rank sum. The last step projects onto one- and two-dimensional input spaces and takes flattenings and quotients in the two other factors. Whenever a flattening of rank $r$ has only $r$ active simple terms, their left and right vectors lie in its column and row spaces. Intersecting the resulting spaces restricts every active term. A quotient with too few available terms rejects the profile. The supplement gives the explicit maps, the propagation rules and the per-reason counts. At eight and nine the rank-sum test alone rejects the listed full profiles. This proves $k\le6$ on every face.
+
+\newpage
+\section*{3. Excluding all nine-gate circuits}
+A face with $k$ doubles has $23-k$ distinct targets. Nine inputs and nine gates make at most eighteen distinct directions available. Thus $k$ is five or six. If $h$ input axes are absent from the targets, exactly $14-k+h$ targets require new wires. There is room for at most $k-5-h$ helper gates. At five doubles every axis occurs and there is no helper. At six doubles either one axis is absent and there is no helper, or all axes occur and one helper is allowed.
+
+\textbf{Putting the coordinates back.} The projective symmetry used on $D$ may change addition cost. In the frame of each listed $D$, enumerate the outer products of two unordered bases of $\F^3$. Each factor has $168/6=28$ bases. All 784 grid choices are retained up to cost-preserving row permutations, column permutations and transpose. Mark each possible absent axis. The fixed points are the members of $D$ with multiplicity two and each required axis outside $D$ with multiplicity one.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+&Five doubles&Six doubles\\
+\midrule
+Grid placements&56,998&97,117\\
+Placements with absent axes marked&56,998&870,092\\
+After 2,956 initial subspace cuts&23,908&170,637\\
+Every subset of the prescribed terms passes (1)&1,051&5,788\\
+After candidate extensions and relaxed XOR closure&642&3,044\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For each additional singleton $z$, test every subset of the prescribed terms together with $z$ against (1). Close the inputs under XORs landing in the union of the surviving candidates and the prescribed terms. When a helper is allowed, any first helper is a sum of two points in this closure. Try each such sum and close again. This is an upper bound on what a circuit could reach.
+
+\textbf{Exact generation.} Grow the known wires from the nine inputs. Insert all newly reachable prescribed targets. Each already has a gate reserved in the budget. Among currently reachable optional targets, branch on the first one selected in a fixed ordering. Exclude earlier reachable choices in that branch: any completion using one can schedule it first. Future choices not yet reachable stay available. An additional branch can spend the spare gate on any reachable helper. This argument covers circuits with arbitrary fan-out. A zero or duplicate wire can be removed from a minimum circuit. At a full assignment apply the contraction, rank-sum and subspace tests. A violated subspace supplies an inequality valid for the whole grid placement.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$k$& Search nodes & Completed visits checked & Surviving profiles\\
+\midrule
+5&30,027,224&287,898&0\\
+6&92,918,348&1,148,309&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Visits can represent the same profile. Emptiness excludes every face with at most nine gates. Applying transposition completes the proof of Theorem 1.
+
+\newpage
+\section*{4. Verification and the remaining gap}
+The doubled-set census was reproduced by independent orbit generation. At seven doubles an independent enumeration using all original subspaces reproduced the same 2,482 profiles. The projection verifier accepted 195 faces from 65 genuine algorithms, each checked against all 729 binary tensor coefficients. An independent truth specification for the circuit generator tries every target subset before closing under XOR and trying each helper. On 1,992 small instances it agreed on all 36,333 feasible subsets, including 2,547 requiring a helper. The generator also recovered each target list of the published 55-addition control at its budgets of 13, 14 and 14. These are local computational cross-checks; the published quotient-rank bounds are mathematical inputs.
+
+\textbf{Relation to prior work.} Karunaratne and Idamekorala~[3] give a 55-addition circuit and fixed-map lower bounds. Sidebottom~[4] minimizes linear circuits for specified factors and searches database orbits. Tomar~[2] bounds the number of products and supplies the quotient-rank data used here. Our contribution is to convert those quotient inequalities into multiplicity constraints on an arbitrary length-23 face and exhaust the circuits with at most nine gates. This yields an addition lower bound even for decompositions outside all known catalogues. Its conclusion for these binary and integer models is
+\[
+                      44\ \le\ C_{23}(3,3,3)\ \le\ 55 .
+\]
+\textbf{A multiplicity refinement.} If $s$ faces have at most four doubled directions, the binary lower bound is $44+s$. For $k\le3$ at least eleven nonaxis targets are required. With $k=4$ and ten gates, all nine axes occur and no helper is available. The 97 doubled-set orbits give 29,006 grid placements. The circuit search on 1,452 surviving placements leaves eight first-factor lists. For each list, three explicit input restrictions force one specified second or third factor to vanish by the column- and row-space conditions on page 2. The supplement gives all eight certificates and a direct matrix verifier. In particular $s=3$ gives 47 additions.
+
+At 54, padding to a sum of 40 leaves 14 unordered budget triples. The balanced triple $(13,13,14)$ survives the individual bounds. The all-circuit bit-vector instance enforces the 729 tensor coefficients. Time-limited runs returned unknown. A binary lower bound transfers to integral coefficients. Arbitrary rational or complex coefficients require an additional argument.
+
+\textbf{Electronic supplement.} The directory \texttt{frontier54/universal} contains the proof and reproduction commands in \texttt{nine.md}. The subdirectory \texttt{profiles} contains the orbit representatives, the tensor filters, their positive controls and a second orbit generator. The two files \texttt{nine-walk-five.txt} and \texttt{nine-walk-six.txt} record finished placements individually. The quotient table is pinned to the following revision and compressed SHA-256.
+\begin{center}\footnotesize\ttfamily
+ecc17abf9983c6b3f94d538a0374131e548f548a\\
+d1318331553642d3822a746d23be85017254b44573621a87db4c1c61c90b2d27
+\end{center}
+
+\small
+\begin{enumerate}
+\item M. Kaminski, D. G. Kirkpatrick and N. H. Bshouty, \emph{Addition requirements for matrix and transposed matrix products}. \href{https://www.cs.ubc.ca/sites/default/files/tr/1986/TR-86-17.pdf}{UBC Technical Report 86-17}, 1986.
+\item T. S. Tomar, \emph{The rank of $3\times3$ matrix multiplication over $\F$ is 23}. \href{https://arxiv.org/abs/2610.11823}{arXiv:2610.11823} and \href{https://github.com/tejasvi/rank333-f2/tree/ecc17abf9983c6b3f94d538a0374131e548f548a}{quotient data and proof}, 2026.
+\item S. Karunaratne and A. Idamekorala, \emph{55 additions suffice for $3\times3$ matrix multiplication at rank 23}. \href{https://arxiv.org/abs/2607.28676}{arXiv:2607.28676}, 2026.
+\item G. Sidebottom, \emph{A 55-addition rank-23 scheme for $3\times3$ matrix multiplication via exact two-sided minimization}. \href{https://arxiv.org/abs/2610.27451}{arXiv:2610.27451}, 2026.
+\item S. Yang et al., \emph{A structural proof of the lower bound 21 for $3\times3$ matrix multiplication over $\F$}. \href{https://arxiv.org/abs/2609.18722}{arXiv:2609.18722}, 2026.
+\end{enumerate}
+\end{document}

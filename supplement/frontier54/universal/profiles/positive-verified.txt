@@ -1,0 +1,3 @@
+unprojected_reason 0 count 195
+all_projected_reason 0 count 195
+near_tight_search_nodes 784

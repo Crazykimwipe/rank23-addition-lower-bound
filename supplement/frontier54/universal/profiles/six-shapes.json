@@ -1,0 +1,3468 @@
+{
+  "generated_utc": "2026-12-02T12:54:06.191012+00:00",
+  "completed_orbits": 170,
+  "tested_full_profiles": 71799,
+  "by_number_of_candidate_singletons": {
+    "101-126": {
+      "completed": 2,
+      "pending": 8
+    },
+    "12-35": {
+      "completed": 72,
+      "pending": 0
+    },
+    "36-45": {
+      "completed": 47,
+      "pending": 0
+    },
+    "46-70": {
+      "completed": 44,
+      "pending": 0
+    },
+    "71-100": {
+      "completed": 5,
+      "pending": 22
+    }
+  },
+  "by_rank_shape": {
+    "rank1x3;rank2x3": {
+      "completed": 0,
+      "pending": 3
+    },
+    "rank1x4;rank2x2": {
+      "completed": 3,
+      "pending": 8
+    },
+    "rank1x5;rank2x1": {
+      "completed": 39,
+      "pending": 8
+    },
+    "rank1x6": {
+      "completed": 128,
+      "pending": 11
+    }
+  },
+  "orbits": [
+    {
+      "original_orbit": 0,
+      "ordered_orbit": 199,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 126,
+      "unfiltered_eleven_subsets": 2031659407077300,
+      "exhaustive_profile_enumeration": false
+    },
+    {
+      "original_orbit": 1,
+      "ordered_orbit": 197,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        36
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 124,
+      "unfiltered_eleven_subsets": 1691114592176724,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 197,
+        "original_id": 1,
+        "exhaustive": false,
+        "elapsed_seconds": 22.067,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 2,
+      "ordered_orbit": 194,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        40
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 106,
+      "unfiltered_eleven_subsets": 277994237408160,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 194,
+        "original_id": 2,
+        "exhaustive": false,
+        "elapsed_seconds": 22.058,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 3,
+      "ordered_orbit": 190,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        44
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 104,
+      "unfiltered_eleven_subsets": 223044792457760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 4,
+      "ordered_orbit": 178,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        56
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 90,
+      "unfiltered_eleven_subsets": 41604694413840,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 178,
+        "original_id": 4,
+        "exhaustive": false,
+        "elapsed_seconds": 22.086,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 5,
+      "ordered_orbit": 172,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        60
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 88,
+      "unfiltered_eleven_subsets": 32006008361808,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 172,
+        "original_id": 5,
+        "exhaustive": false,
+        "elapsed_seconds": 22.132,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 6,
+      "ordered_orbit": 179,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        64
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 92,
+      "unfiltered_eleven_subsets": 53752237906276,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 179,
+        "original_id": 6,
+        "exhaustive": false,
+        "elapsed_seconds": 22.127,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 7,
+      "ordered_orbit": 145,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 56,
+      "unfiltered_eleven_subsets": 148902215280,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 8,
+      "ordered_orbit": 113,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        200
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 45,
+      "unfiltered_eleven_subsets": 10150595910,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 9,
+      "ordered_orbit": 160,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 66,
+      "unfiltered_eleven_subsets": 1074082795968,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 10,
+      "ordered_orbit": 128,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 49,
+      "unfiltered_eleven_subsets": 29135916264,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 11,
+      "ordered_orbit": 84,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 38,
+      "unfiltered_eleven_subsets": 1203322288,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 12,
+      "ordered_orbit": 191,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        18,
+        40
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 104,
+      "unfiltered_eleven_subsets": 223044792457760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 13,
+      "ordered_orbit": 192,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        18,
+        44
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 104,
+      "unfiltered_eleven_subsets": 223044792457760,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 192,
+        "original_id": 13,
+        "exhaustive": false,
+        "elapsed_seconds": 22.064,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 14,
+      "ordered_orbit": 173,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        18,
+        58
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 88,
+      "unfiltered_eleven_subsets": 32006008361808,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 173,
+        "original_id": 14,
+        "exhaustive": false,
+        "elapsed_seconds": 22.097,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 15,
+      "ordered_orbit": 186,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        18,
+        64
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 95,
+      "unfiltered_eleven_subsets": 78083581816435,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 186,
+        "original_id": 15,
+        "exhaustive": false,
+        "elapsed_seconds": 22.454,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 16,
+      "ordered_orbit": 146,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        18,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 56,
+      "unfiltered_eleven_subsets": 148902215280,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 17,
+      "ordered_orbit": 159,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        18,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 64,
+      "unfiltered_eleven_subsets": 743595781824,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 18,
+      "ordered_orbit": 121,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        18,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 48,
+      "unfiltered_eleven_subsets": 22595200368,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 19,
+      "ordered_orbit": 72,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        18,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 36,
+      "unfiltered_eleven_subsets": 600805296,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 20,
+      "ordered_orbit": 196,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        40
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 118,
+      "unfiltered_eleven_subsets": 956830951635624,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 196,
+        "original_id": 20,
+        "exhaustive": false,
+        "elapsed_seconds": 22.046,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 21,
+      "ordered_orbit": 195,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        44
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 108,
+      "unfiltered_eleven_subsets": 344985116783580,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 195,
+        "original_id": 21,
+        "exhaustive": false,
+        "elapsed_seconds": 22.051,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 22,
+      "ordered_orbit": 185,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        48
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 94,
+      "unfiltered_eleven_subsets": 69042324974532,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 185,
+        "original_id": 22,
+        "exhaustive": false,
+        "elapsed_seconds": 22.059,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 23,
+      "ordered_orbit": 180,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        52
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 92,
+      "unfiltered_eleven_subsets": 53752237906276,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 180,
+        "original_id": 23,
+        "exhaustive": false,
+        "elapsed_seconds": 22.046,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 24,
+      "ordered_orbit": 181,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        60
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 92,
+      "unfiltered_eleven_subsets": 53752237906276,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 181,
+        "original_id": 24,
+        "exhaustive": false,
+        "elapsed_seconds": 22.052,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 25,
+      "ordered_orbit": 166,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        128
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 76,
+      "unfiltered_eleven_subsets": 5727160371180,
+      "exhaustive_profile_enumeration": true,
+      "per_orbit_trial": {
+        "ordered_id": 166,
+        "original_id": 25,
+        "exhaustive": false,
+        "elapsed_seconds": 22.268,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 26,
+      "ordered_orbit": 157,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        136
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 62,
+      "unfiltered_eleven_subsets": 508271323092,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 27,
+      "ordered_orbit": 162,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 69,
+      "unfiltered_eleven_subsets": 1823810410032,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 28,
+      "ordered_orbit": 150,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 57,
+      "unfiltered_eleven_subsets": 184509266760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 29,
+      "ordered_orbit": 122,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 48,
+      "unfiltered_eleven_subsets": 22595200368,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 30,
+      "ordered_orbit": 107,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 43,
+      "unfiltered_eleven_subsets": 5752004349,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 31,
+      "ordered_orbit": 93,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        24,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 40,
+      "unfiltered_eleven_subsets": 2311801440,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 32,
+      "ordered_orbit": 188,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        26,
+        44
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 100,
+      "unfiltered_eleven_subsets": 141629804643600,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 188,
+        "original_id": 32,
+        "exhaustive": false,
+        "elapsed_seconds": 22.063,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 33,
+      "ordered_orbit": 174,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        26,
+        50
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 88,
+      "unfiltered_eleven_subsets": 32006008361808,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 174,
+        "original_id": 33,
+        "exhaustive": false,
+        "elapsed_seconds": 22.102,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 34,
+      "ordered_orbit": 175,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        26,
+        54
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 88,
+      "unfiltered_eleven_subsets": 32006008361808,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 175,
+        "original_id": 34,
+        "exhaustive": false,
+        "elapsed_seconds": 22.073,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 35,
+      "ordered_orbit": 182,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        26,
+        58
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 92,
+      "unfiltered_eleven_subsets": 53752237906276,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 182,
+        "original_id": 35,
+        "exhaustive": false,
+        "elapsed_seconds": 22.046,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 36,
+      "ordered_orbit": 183,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        26,
+        62
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 92,
+      "unfiltered_eleven_subsets": 53752237906276,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 183,
+        "original_id": 36,
+        "exhaustive": false,
+        "elapsed_seconds": 22.045,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 37,
+      "ordered_orbit": 152,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        26,
+        192
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 59,
+      "unfiltered_eleven_subsets": 279871768995,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 38,
+      "ordered_orbit": 147,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        26,
+        256
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 56,
+      "unfiltered_eleven_subsets": 148902215280,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 39,
+      "ordered_orbit": 163,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        48,
+        64
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 71,
+      "unfiltered_eleven_subsets": 2560547383576,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 40,
+      "ordered_orbit": 158,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        48,
+        128
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 62,
+      "unfiltered_eleven_subsets": 508271323092,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 41,
+      "ordered_orbit": 99,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        48,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 41,
+      "unfiltered_eleven_subsets": 3159461968,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 42,
+      "ordered_orbit": 142,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        48,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 55,
+      "unfiltered_eleven_subsets": 119653565850,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 43,
+      "ordered_orbit": 123,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        48,
+        386
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 48,
+      "unfiltered_eleven_subsets": 22595200368,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 44,
+      "ordered_orbit": 85,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        48,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 38,
+      "unfiltered_eleven_subsets": 1203322288,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 45,
+      "ordered_orbit": 41,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        48,
+        456
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 30,
+      "unfiltered_eleven_subsets": 54627300,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 46,
+      "ordered_orbit": 164,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        50,
+        64
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 71,
+      "unfiltered_eleven_subsets": 2560547383576,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 47,
+      "ordered_orbit": 167,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        54,
+        64
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 77,
+      "unfiltered_eleven_subsets": 6681687099710,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 167,
+        "original_id": 47,
+        "exhaustive": false,
+        "elapsed_seconds": 22.256,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 48,
+      "ordered_orbit": 154,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        54,
+        128
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 61,
+      "unfiltered_eleven_subsets": 418094152866,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 49,
+      "ordered_orbit": 100,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        54,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 41,
+      "unfiltered_eleven_subsets": 3159461968,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 50,
+      "ordered_orbit": 155,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        54,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 61,
+      "unfiltered_eleven_subsets": 418094152866,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 51,
+      "ordered_orbit": 68,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        54,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 35,
+      "unfiltered_eleven_subsets": 417225900,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 52,
+      "ordered_orbit": 165,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        56,
+        64
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 73,
+      "unfiltered_eleven_subsets": 3558497368608,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 53,
+      "ordered_orbit": 131,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        56,
+        128
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 52,
+      "unfiltered_eleven_subsets": 60403728840,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 54,
+      "ordered_orbit": 124,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        56,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 48,
+      "unfiltered_eleven_subsets": 22595200368,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 55,
+      "ordered_orbit": 109,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        56,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 44,
+      "unfiltered_eleven_subsets": 7669339132,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 56,
+      "ordered_orbit": 69,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        56,
+        392
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 35,
+      "unfiltered_eleven_subsets": 417225900,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 57,
+      "ordered_orbit": 114,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        56,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 45,
+      "unfiltered_eleven_subsets": 10150595910,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 58,
+      "ordered_orbit": 55,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        62,
+        448
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 33,
+      "unfiltered_eleven_subsets": 193536720,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 59,
+      "ordered_orbit": 132,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        64,
+        432
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 52,
+      "unfiltered_eleven_subsets": 60403728840,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 60,
+      "ordered_orbit": 130,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        64,
+        434
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 50,
+      "unfiltered_eleven_subsets": 37353738800,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 61,
+      "ordered_orbit": 140,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        64,
+        438
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 54,
+      "unfiltered_eleven_subsets": 95722852680,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 62,
+      "ordered_orbit": 143,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        128,
+        152
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 55,
+      "unfiltered_eleven_subsets": 119653565850,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 63,
+      "ordered_orbit": 133,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        128,
+        288
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 52,
+      "unfiltered_eleven_subsets": 60403728840,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 64,
+      "ordered_orbit": 134,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        128,
+        292
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 52,
+      "unfiltered_eleven_subsets": 60403728840,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 65,
+      "ordered_orbit": 115,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        128,
+        360
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 45,
+      "unfiltered_eleven_subsets": 10150595910,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 66,
+      "ordered_orbit": 108,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        128,
+        365
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 43,
+      "unfiltered_eleven_subsets": 5752004349,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 67,
+      "ordered_orbit": 86,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        128,
+        504
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 38,
+      "unfiltered_eleven_subsets": 1203322288,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 68,
+      "ordered_orbit": 116,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        128,
+        511
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 45,
+      "unfiltered_eleven_subsets": 10150595910,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 69,
+      "ordered_orbit": 151,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        136,
+        192
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 57,
+      "unfiltered_eleven_subsets": 184509266760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 70,
+      "ordered_orbit": 110,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        208
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 44,
+      "unfiltered_eleven_subsets": 7669339132,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 71,
+      "ordered_orbit": 153,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        216
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 59,
+      "unfiltered_eleven_subsets": 279871768995,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 72,
+      "ordered_orbit": 161,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 67,
+      "unfiltered_eleven_subsets": 1285063345176,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 73,
+      "ordered_orbit": 117,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        360
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 45,
+      "unfiltered_eleven_subsets": 10150595910,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 74,
+      "ordered_orbit": 135,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 52,
+      "unfiltered_eleven_subsets": 60403728840,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 75,
+      "ordered_orbit": 87,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        432
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 38,
+      "unfiltered_eleven_subsets": 1203322288,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 76,
+      "ordered_orbit": 104,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        438
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 42,
+      "unfiltered_eleven_subsets": 4280561376,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 77,
+      "ordered_orbit": 136,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 52,
+      "unfiltered_eleven_subsets": 60403728840,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 78,
+      "ordered_orbit": 94,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        192,
+        504
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 40,
+      "unfiltered_eleven_subsets": 2311801440,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 79,
+      "ordered_orbit": 95,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        384,
+        432
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 40,
+      "unfiltered_eleven_subsets": 2311801440,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 80,
+      "ordered_orbit": 111,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        384,
+        438
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 44,
+      "unfiltered_eleven_subsets": 7669339132,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 81,
+      "ordered_orbit": 34,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        384,
+        440
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 29,
+      "unfiltered_eleven_subsets": 34597290,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 82,
+      "ordered_orbit": 141,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        384,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 54,
+      "unfiltered_eleven_subsets": 95722852680,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 83,
+      "ordered_orbit": 80,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        384,
+        456
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 37,
+      "unfiltered_eleven_subsets": 854992152,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 84,
+      "ordered_orbit": 73,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        386,
+        434
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 36,
+      "unfiltered_eleven_subsets": 600805296,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 85,
+      "ordered_orbit": 81,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        392,
+        448
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 37,
+      "unfiltered_eleven_subsets": 854992152,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 86,
+      "ordered_orbit": 23,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        448,
+        496
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 27,
+      "unfiltered_eleven_subsets": 13037895,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 87,
+      "ordered_orbit": 88,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        8,
+        448,
+        504
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 38,
+      "unfiltered_eleven_subsets": 1203322288,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 88,
+      "ordered_orbit": 171,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        40,
+        56
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 82,
+      "unfiltered_eleven_subsets": 14002561581840,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 171,
+        "original_id": 88,
+        "exhaustive": false,
+        "elapsed_seconds": 22.023,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 89,
+      "ordered_orbit": 138,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        40,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 53,
+      "unfiltered_eleven_subsets": 76223753060,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 90,
+      "ordered_orbit": 96,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        40,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 40,
+      "unfiltered_eleven_subsets": 2311801440,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 91,
+      "ordered_orbit": 56,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        40,
+        408
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 33,
+      "unfiltered_eleven_subsets": 193536720,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 92,
+      "ordered_orbit": 63,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        40,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 34,
+      "unfiltered_eleven_subsets": 286097760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 93,
+      "ordered_orbit": 168,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        44,
+        60
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 80,
+      "unfiltered_eleven_subsets": 10477677064400,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 168,
+        "original_id": 93,
+        "exhaustive": false,
+        "elapsed_seconds": 22.054,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 94,
+      "ordered_orbit": 156,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        56,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 61,
+      "unfiltered_eleven_subsets": 418094152866,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 95,
+      "ordered_orbit": 118,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        56,
+        280
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 45,
+      "unfiltered_eleven_subsets": 10150595910,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 96,
+      "ordered_orbit": 74,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        56,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 36,
+      "unfiltered_eleven_subsets": 600805296,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 97,
+      "ordered_orbit": 125,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        56,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 48,
+      "unfiltered_eleven_subsets": 22595200368,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 98,
+      "ordered_orbit": 57,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        60,
+        448
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 33,
+      "unfiltered_eleven_subsets": 193536720,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 99,
+      "ordered_orbit": 144,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        80,
+        192
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 55,
+      "unfiltered_eleven_subsets": 119653565850,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 100,
+      "ordered_orbit": 105,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        192,
+        312
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 42,
+      "unfiltered_eleven_subsets": 4280561376,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 101,
+      "ordered_orbit": 106,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        192,
+        360
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 42,
+      "unfiltered_eleven_subsets": 4280561376,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 102,
+      "ordered_orbit": 89,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        192,
+        368
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 38,
+      "unfiltered_eleven_subsets": 1203322288,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 103,
+      "ordered_orbit": 137,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        192,
+        504
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 52,
+      "unfiltered_eleven_subsets": 60403728840,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 104,
+      "ordered_orbit": 58,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        280,
+        448
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 33,
+      "unfiltered_eleven_subsets": 193536720,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 105,
+      "ordered_orbit": 35,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        320,
+        368
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 29,
+      "unfiltered_eleven_subsets": 34597290,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 106,
+      "ordered_orbit": 59,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        320,
+        504
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 33,
+      "unfiltered_eleven_subsets": 193536720,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 107,
+      "ordered_orbit": 45,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        448,
+        480
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 31,
+      "unfiltered_eleven_subsets": 84672315,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 108,
+      "ordered_orbit": 119,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        24,
+        448,
+        504
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 46,
+      "unfiltered_eleven_subsets": 13340783196,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 109,
+      "ordered_orbit": 169,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        25,
+        41,
+        57
+      ],
+      "matrix_rank_shape": "rank1x3;rank2x3",
+      "allowed_single_directions": 80,
+      "unfiltered_eleven_subsets": 10477677064400,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 169,
+        "original_id": 109,
+        "exhaustive": false,
+        "elapsed_seconds": 22.047,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 110,
+      "ordered_orbit": 75,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        56,
+        112,
+        448
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 36,
+      "unfiltered_eleven_subsets": 600805296,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 111,
+      "ordered_orbit": 187,
+      "doubled_matrices": [
+        1,
+        2,
+        4,
+        56,
+        448,
+        511
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 96,
+      "unfiltered_eleven_subsets": 88188515933856,
+      "exhaustive_profile_enumeration": true,
+      "per_orbit_trial": {
+        "ordered_id": 187,
+        "original_id": 111,
+        "exhaustive": true,
+        "candidates": 96,
+        "constraints": 1500067,
+        "search_nodes": 399,
+        "profiles": 0,
+        "elapsed_seconds": 8.123,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 112,
+      "ordered_orbit": 13,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        16,
+        36,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 24,
+      "unfiltered_eleven_subsets": 2496144,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 113,
+      "ordered_orbit": 139,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        16,
+        36,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 53,
+      "unfiltered_eleven_subsets": 76223753060,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 114,
+      "ordered_orbit": 26,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        16,
+        36,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 28,
+      "unfiltered_eleven_subsets": 21474180,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 115,
+      "ordered_orbit": 1,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        16,
+        36,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 15,
+      "unfiltered_eleven_subsets": 1365,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 116,
+      "ordered_orbit": 101,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        16,
+        256,
+        260
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 41,
+      "unfiltered_eleven_subsets": 3159461968,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 117,
+      "ordered_orbit": 90,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        16,
+        256,
+        292
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 38,
+      "unfiltered_eleven_subsets": 1203322288,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 118,
+      "ordered_orbit": 198,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        32,
+        36
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 124,
+      "unfiltered_eleven_subsets": 1691114592176724,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 198,
+        "original_id": 118,
+        "exhaustive": false,
+        "elapsed_seconds": 22.042,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 119,
+      "ordered_orbit": 193,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        32,
+        37
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 104,
+      "unfiltered_eleven_subsets": 223044792457760,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 193,
+        "original_id": 119,
+        "exhaustive": false,
+        "elapsed_seconds": 22.042,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 120,
+      "ordered_orbit": 76,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        32,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 36,
+      "unfiltered_eleven_subsets": 600805296,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 121,
+      "ordered_orbit": 148,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        32,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 56,
+      "unfiltered_eleven_subsets": 148902215280,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 122,
+      "ordered_orbit": 92,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        32,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 39,
+      "unfiltered_eleven_subsets": 1676056044,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 123,
+      "ordered_orbit": 60,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        32,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 33,
+      "unfiltered_eleven_subsets": 193536720,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 124,
+      "ordered_orbit": 8,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        32,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 22,
+      "unfiltered_eleven_subsets": 705432,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 125,
+      "ordered_orbit": 176,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        34,
+        37
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 88,
+      "unfiltered_eleven_subsets": 32006008361808,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 176,
+        "original_id": 125,
+        "exhaustive": false,
+        "elapsed_seconds": 22.041,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 126,
+      "ordered_orbit": 112,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        192,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 44,
+      "unfiltered_eleven_subsets": 7669339132,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 127,
+      "ordered_orbit": 19,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        192,
+        260
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 26,
+      "unfiltered_eleven_subsets": 7726160,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 128,
+      "ordered_orbit": 2,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        192,
+        288
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 19,
+      "unfiltered_eleven_subsets": 75582,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 129,
+      "ordered_orbit": 97,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        256,
+        260
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 40,
+      "unfiltered_eleven_subsets": 2311801440,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 130,
+      "ordered_orbit": 61,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        256,
+        288
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 33,
+      "unfiltered_eleven_subsets": 193536720,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 131,
+      "ordered_orbit": 82,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        256,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 37,
+      "unfiltered_eleven_subsets": 854992152,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 132,
+      "ordered_orbit": 52,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        18,
+        256,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 32,
+      "unfiltered_eleven_subsets": 129024480,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 133,
+      "ordered_orbit": 189,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        32,
+        37
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 100,
+      "unfiltered_eleven_subsets": 141629804643600,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 189,
+        "original_id": 133,
+        "exhaustive": false,
+        "elapsed_seconds": 22.044,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 134,
+      "ordered_orbit": 102,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        32,
+        128
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 41,
+      "unfiltered_eleven_subsets": 3159461968,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 135,
+      "ordered_orbit": 126,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        32,
+        256
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 48,
+      "unfiltered_eleven_subsets": 22595200368,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 136,
+      "ordered_orbit": 177,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        34,
+        36
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 88,
+      "unfiltered_eleven_subsets": 32006008361808,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 177,
+        "original_id": 136,
+        "exhaustive": false,
+        "elapsed_seconds": 22.16,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 137,
+      "ordered_orbit": 184,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        34,
+        37
+      ],
+      "matrix_rank_shape": "rank1x3;rank2x3",
+      "allowed_single_directions": 92,
+      "unfiltered_eleven_subsets": 53752237906276,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 184,
+        "original_id": 137,
+        "exhaustive": false,
+        "elapsed_seconds": 22.068,
+        "budget_seconds": 22.0
+      }
+    },
+    {
+      "original_orbit": 138,
+      "ordered_orbit": 127,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        36,
+        256
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 48,
+      "unfiltered_eleven_subsets": 22595200368,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 139,
+      "ordered_orbit": 77,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        256,
+        260
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 36,
+      "unfiltered_eleven_subsets": 600805296,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 140,
+      "ordered_orbit": 27,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        256,
+        288
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 28,
+      "unfiltered_eleven_subsets": 21474180,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 141,
+      "ordered_orbit": 36,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        26,
+        256,
+        292
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 29,
+      "unfiltered_eleven_subsets": 34597290,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 142,
+      "ordered_orbit": 28,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        128,
+        176
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 28,
+      "unfiltered_eleven_subsets": 21474180,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 143,
+      "ordered_orbit": 129,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        128,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 49,
+      "unfiltered_eleven_subsets": 29135916264,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 144,
+      "ordered_orbit": 98,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        128,
+        260
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 40,
+      "unfiltered_eleven_subsets": 2311801440,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 145,
+      "ordered_orbit": 53,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        128,
+        262
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 32,
+      "unfiltered_eleven_subsets": 129024480,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 146,
+      "ordered_orbit": 78,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        128,
+        292
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 36,
+      "unfiltered_eleven_subsets": 600805296,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 147,
+      "ordered_orbit": 70,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        128,
+        325
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 35,
+      "unfiltered_eleven_subsets": 417225900,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 148,
+      "ordered_orbit": 46,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        128,
+        360
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 31,
+      "unfiltered_eleven_subsets": 84672315,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 149,
+      "ordered_orbit": 16,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        128,
+        365
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 25,
+      "unfiltered_eleven_subsets": 4457400,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 150,
+      "ordered_orbit": 29,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        160,
+        384
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 28,
+      "unfiltered_eleven_subsets": 21474180,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 151,
+      "ordered_orbit": 120,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        192,
+        216
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 46,
+      "unfiltered_eleven_subsets": 13340783196,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 152,
+      "ordered_orbit": 79,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        192,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 36,
+      "unfiltered_eleven_subsets": 600805296,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 153,
+      "ordered_orbit": 37,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        192,
+        325
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 29,
+      "unfiltered_eleven_subsets": 34597290,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 154,
+      "ordered_orbit": 14,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        192,
+        365
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 24,
+      "unfiltered_eleven_subsets": 2496144,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 155,
+      "ordered_orbit": 54,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        192,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 32,
+      "unfiltered_eleven_subsets": 129024480,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 156,
+      "ordered_orbit": 3,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        192,
+        390
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 21,
+      "unfiltered_eleven_subsets": 352716,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 157,
+      "ordered_orbit": 64,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        192,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 34,
+      "unfiltered_eleven_subsets": 286097760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 158,
+      "ordered_orbit": 4,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        192,
+        455
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 21,
+      "unfiltered_eleven_subsets": 352716,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 159,
+      "ordered_orbit": 83,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        193,
+        217
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 37,
+      "unfiltered_eleven_subsets": 854992152,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 160,
+      "ordered_orbit": 71,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        384,
+        390
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 35,
+      "unfiltered_eleven_subsets": 417225900,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 161,
+      "ordered_orbit": 62,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        384,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 33,
+      "unfiltered_eleven_subsets": 193536720,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 162,
+      "ordered_orbit": 38,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        32,
+        448,
+        455
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 29,
+      "unfiltered_eleven_subsets": 34597290,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 163,
+      "ordered_orbit": 5,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        54,
+        192
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 21,
+      "unfiltered_eleven_subsets": 352716,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 164,
+      "ordered_orbit": 149,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        54,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 56,
+      "unfiltered_eleven_subsets": 148902215280,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 165,
+      "ordered_orbit": 20,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        54,
+        320
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 26,
+      "unfiltered_eleven_subsets": 7726160,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 166,
+      "ordered_orbit": 65,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        192,
+        256
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 34,
+      "unfiltered_eleven_subsets": 286097760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 167,
+      "ordered_orbit": 30,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        192,
+        260
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 28,
+      "unfiltered_eleven_subsets": 21474180,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 168,
+      "ordered_orbit": 24,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        192,
+        288
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 27,
+      "unfiltered_eleven_subsets": 13037895,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 169,
+      "ordered_orbit": 31,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        192,
+        292
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 28,
+      "unfiltered_eleven_subsets": 21474180,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 170,
+      "ordered_orbit": 9,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        192,
+        360
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 22,
+      "unfiltered_eleven_subsets": 705432,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 171,
+      "ordered_orbit": 91,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        256,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 38,
+      "unfiltered_eleven_subsets": 1203322288,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 172,
+      "ordered_orbit": 42,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        256,
+        438
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 30,
+      "unfiltered_eleven_subsets": 54627300,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 173,
+      "ordered_orbit": 43,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        256,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 30,
+      "unfiltered_eleven_subsets": 54627300,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 174,
+      "ordered_orbit": 21,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        256,
+        511
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 26,
+      "unfiltered_eleven_subsets": 7726160,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 175,
+      "ordered_orbit": 32,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        320,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 28,
+      "unfiltered_eleven_subsets": 21474180,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 176,
+      "ordered_orbit": 6,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        320,
+        438
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 21,
+      "unfiltered_eleven_subsets": 352716,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 177,
+      "ordered_orbit": 33,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        320,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 28,
+      "unfiltered_eleven_subsets": 21474180,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 178,
+      "ordered_orbit": 66,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        384,
+        390
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 34,
+      "unfiltered_eleven_subsets": 286097760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 179,
+      "ordered_orbit": 47,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        384,
+        438
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 31,
+      "unfiltered_eleven_subsets": 84672315,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 180,
+      "ordered_orbit": 48,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        36,
+        384,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 31,
+      "unfiltered_eleven_subsets": 84672315,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 181,
+      "ordered_orbit": 10,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        37,
+        256,
+        288
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 23,
+      "unfiltered_eleven_subsets": 1352078,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 182,
+      "ordered_orbit": 17,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        256,
+        260,
+        432
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 25,
+      "unfiltered_eleven_subsets": 4457400,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 183,
+      "ordered_orbit": 22,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        256,
+        260,
+        504
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 26,
+      "unfiltered_eleven_subsets": 7726160,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 184,
+      "ordered_orbit": 67,
+      "doubled_matrices": [
+        1,
+        2,
+        8,
+        256,
+        292,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 34,
+      "unfiltered_eleven_subsets": 286097760,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 185,
+      "ordered_orbit": 39,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        32,
+        320,
+        325
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 29,
+      "unfiltered_eleven_subsets": 34597290,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 186,
+      "ordered_orbit": 49,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        32,
+        320,
+        360
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 31,
+      "unfiltered_eleven_subsets": 84672315,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 187,
+      "ordered_orbit": 11,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        32,
+        320,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 23,
+      "unfiltered_eleven_subsets": 1352078,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 188,
+      "ordered_orbit": 25,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        32,
+        320,
+        448
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 27,
+      "unfiltered_eleven_subsets": 13037895,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 189,
+      "ordered_orbit": 7,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        32,
+        320,
+        504
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 21,
+      "unfiltered_eleven_subsets": 352716,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 190,
+      "ordered_orbit": 44,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        32,
+        448,
+        455
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 30,
+      "unfiltered_eleven_subsets": 54627300,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 191,
+      "ordered_orbit": 18,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        32,
+        472,
+        479
+      ],
+      "matrix_rank_shape": "rank1x4;rank2x2",
+      "allowed_single_directions": 25,
+      "unfiltered_eleven_subsets": 4457400,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 192,
+      "ordered_orbit": 103,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        36,
+        192,
+        260
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 41,
+      "unfiltered_eleven_subsets": 3159461968,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 193,
+      "ordered_orbit": 15,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        36,
+        192,
+        360
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 24,
+      "unfiltered_eleven_subsets": 2496144,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 194,
+      "ordered_orbit": 50,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        36,
+        256,
+        365
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 31,
+      "unfiltered_eleven_subsets": 84672315,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 195,
+      "ordered_orbit": 12,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        36,
+        320,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 23,
+      "unfiltered_eleven_subsets": 1352078,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 196,
+      "ordered_orbit": 0,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        39,
+        256,
+        288
+      ],
+      "matrix_rank_shape": "rank1x5;rank2x1",
+      "allowed_single_directions": 12,
+      "unfiltered_eleven_subsets": 12,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 197,
+      "ordered_orbit": 40,
+      "doubled_matrices": [
+        1,
+        2,
+        24,
+        256,
+        365,
+        438
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 29,
+      "unfiltered_eleven_subsets": 34597290,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 198,
+      "ordered_orbit": 51,
+      "doubled_matrices": [
+        1,
+        2,
+        32,
+        56,
+        320,
+        384
+      ],
+      "matrix_rank_shape": "rank1x6",
+      "allowed_single_directions": 31,
+      "unfiltered_eleven_subsets": 84672315,
+      "exhaustive_profile_enumeration": true
+    },
+    {
+      "original_orbit": 199,
+      "ordered_orbit": 170,
+      "doubled_matrices": [
+        1,
+        16,
+        19,
+        20,
+        36,
+        44
+      ],
+      "matrix_rank_shape": "rank1x3;rank2x3",
+      "allowed_single_directions": 80,
+      "unfiltered_eleven_subsets": 10477677064400,
+      "exhaustive_profile_enumeration": false,
+      "per_orbit_trial": {
+        "ordered_id": 170,
+        "original_id": 199,
+        "exhaustive": false,
+        "elapsed_seconds": 22.109,
+        "budget_seconds": 22.0
+      }
+    }
+  ]
+}
